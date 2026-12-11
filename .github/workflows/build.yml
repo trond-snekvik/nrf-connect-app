@@ -10,7 +10,7 @@ on:
       board:
         description: 'Board to build for'
         required: true
-        default: 'nrf52dk'
+        default: 'nrf52dk/nrf52832'
 
 jobs:
   build:
@@ -30,7 +30,7 @@ jobs:
       - name: Build firmware
         working-directory: app
         run: |
-          west build -b ${{ github.event.inputs.board || 'nrf52dk' }}
+          west build -b ${{ github.event.inputs.board || 'nrf52dk/nrf52832' }}
 
       - name: Archive firmware
         uses: actions/upload-artifact@v4
