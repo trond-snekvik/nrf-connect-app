@@ -33,7 +33,7 @@ jobs:
           west build -b ${{ github.event.inputs.board || 'nrf52dk_nrf52832' }}
 
       - name: Archive firmware
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@v4
         with:
           name: firmware
           path: |
