@@ -10,5 +10,5 @@ manifest:
     - name: nrf
       remote: nrfconnect
       repo-path: sdk-nrf
-      revision: v2.5.1
+      revision: v3.4.3
       import: true
